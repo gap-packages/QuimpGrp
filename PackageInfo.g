@@ -33,7 +33,7 @@ SourceRepository := rec(
     URL := "https://github.com/gap-packages/QuimpGrp",
 ),
 IssueTrackerURL := Concatenation( ~.SourceRepository.URL, "/issues" ),
-PackageWWWHome  := "https://DominikBernhardt.github.io/QuimpGrp/",
+PackageWWWHome  := "https://gap-packages.github.io/QuimpGrp/",
 PackageInfoURL  := Concatenation( ~.PackageWWWHome, "PackageInfo.g" ),
 README_URL      := Concatenation( ~.PackageWWWHome, "README.md" ),
 ArchiveURL      := Concatenation( ~.SourceRepository.URL,
