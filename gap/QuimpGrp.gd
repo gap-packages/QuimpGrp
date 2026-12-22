@@ -13,7 +13,7 @@
 #! quasiprimitive groups into seven types:
 #! HA, AS, TW, HS, HC, PA, SD, CD.
 #! In this package, we use the notation for the Praeger-O'Nan-Scott-types
-#! as give in <Cite Key="Praeger_Baddeley"/>.
+#! as given in <Cite Key="Praeger_Baddeley"/>.
 #! We provide access methods for the library of quimp groups as well as
 #! some additional functionality for quasiprimitive groups as described
 #! below.<P/>
@@ -76,7 +76,7 @@ DeclareProperty("IsQuimp", IsPermGroup);
 #! <Cite Key="Praeger_Baddeley"/>, Praeger and Baddeley then divide the
 #! quasiprimitive groups into seven types:
 #! HA, AS, TW, HS, HC, PA, SD, CD.
-#! Currently this function is only implemented for group of degree less than 216000.
+#! Currently this function is only implemented for groups of degree less than 216000.
 DeclareAttribute("PraegerONanScottType", IsPermGroup);
 
 DeclareSynonym( "QuasiprimitiveONanScottType", PraegerONanScottType);
@@ -93,7 +93,7 @@ DeclareSynonym( "QuasiprimitiveONanScottType", PraegerONanScottType);
 DeclareGlobalFunction("NrQuimpGroups");
 
 #! @Arguments G
-#! @Returns A record or and error
+#! @Returns A record or an error
 #! @Description This function returns  the  socle type of the
 #! quasiprimitive permutation group <A>G</A> or an error if <A>G</A> is not
 #! quasiprimitive on its moved points. The socle of a quasiprimitive group is a direct product of
@@ -123,7 +123,7 @@ DeclareGlobalFunction( "AllQuimpGroups" );
 DeclareGlobalFunction("OneQuimpGroup");
 
 #! @Arguments deg, nr
-#! @Returns A permutation group of <K>fail</K>
+#! @Returns A permutation group or <K>fail</K>
 #! @Description Returns the quimp group of degree <A>deg</A> and number
 #! <A>nr</A> or <K>fail</K> if no such group exists.
 DeclareGlobalFunction("QuimpGroup");

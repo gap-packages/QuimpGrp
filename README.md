@@ -3,7 +3,7 @@
 
 # The GAP package QuimpGrp
 
-This package provides a databse for all <ins>**qu**</ins>asiprimitive, <ins>**imp**</ins>rimitive permutation
+This package provides a database for all <ins>**qu**</ins>asiprimitive, <ins>**imp**</ins>rimitive permutation
 groups of degree at most 4095.
 
 ## Installation
@@ -16,7 +16,7 @@ library.
 
 ## Contact
 
-Please report any bus using the issue tracker
+Please report any bugs using the issue tracker
 > https://github.com/gap-packages/QuimpGrp/issues
 
 ## License
